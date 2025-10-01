@@ -110,16 +110,16 @@
     bottom: 0;
     left: 50%;
     width: 0;
-    height: 3px;
+    height: 1px;
     background: linear-gradient(90deg, #667eea, #764ba2);
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     transform: translateX(-50%);
     border-radius: 0 0 20px 20px;
-}
+} 
 
 .city-input:focus~.search-focus-line {
     width: 100%;
-}
+} 
 
 /* Search Suggestions */
 .search-suggestions {
@@ -1399,3 +1399,203 @@
         border-color: rgba(255, 255, 255, 0.1);
     }
 }
+
+
+
+
+/* Dark mode styles */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode .weather-container {
+    border-color: #333;
+}
+
+body.dark-mode .weather-header,
+body.dark-mode .weather-subtitle,
+body.dark-mode .city-name,
+body.dark-mode .country-name,
+body.dark-mode .search-time,
+body.dark-mode .description p,
+body.dark-mode .detail-label,
+body.dark-mode .tip-content,
+body.dark-mode .activity-tag {
+    color: #ffffff;
+}
+
+body.dark-mode .city-input {
+    background-color: #2d2d2d;
+    color: #ffffff;
+    border-color: #444;
+}
+
+body.dark-mode .search-focus-line {
+    background-color: #444;
+}
+
+body.dark-mode .search-btn,
+body.dark-mode .history-item,
+body.dark-mode .theme-toggle-btn {
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #444;
+}
+
+body.dark-mode .search-btn:hover,
+body.dark-mode .history-item:hover,
+body.dark-mode .theme-toggle-btn:hover {
+    background-color: #444;
+}
+
+body.dark-mode .weather-card {
+    background-color: #252525;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .detail-bar {
+    background-color: #333;
+}
+
+body.dark-mode .detail-progress {
+    background-color: #4dabf7;
+}
+
+body.dark-mode .wind-progress {
+    background-color: #5c94fc;
+}
+
+/* Theme toggle button positioning */
+.theme-toggle-btn {
+    position: absolute;
+    top: 20px;
+    left: 85%;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 10;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.theme-toggle-btn:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode .theme-toggle-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ========== RESPONSIVENESS ========== */
+
+/* Devices up to 320px */
+@media (max-width: 320px) {
+    .weather-container {
+        padding: 8px !important;
+        font-size: 14px !important;
+    }
+
+    .theme-toggle-btn {
+        top: 10px;
+        left: 60%;
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+    }
+
+    .city-input {
+        font-size: 14px !important;
+        padding: 8px 6px !important;
+    }
+
+    .weather-header,
+    .city-name {
+        font-size: 1.1rem !important;
+    }
+}
+
+/* Devices up to 480px */
+@media (max-width: 480px) {
+    .weather-container {
+        padding: 12px !important;
+        font-size: 16px !important;
+    }
+
+    .theme-toggle-btn {
+        top: 14px;
+        left: 60%;
+        width: 35px;
+        height: 35px;
+        font-size: 18px;
+    }
+
+    .city-input {
+        font-size: 15px !important;
+        padding: 10px 8px !important;
+    }
+
+    .weather-header,
+    .city-name {
+        font-size: 1.2rem !important;
+    }
+}
+
+/* Devices up to 768px */
+@media (max-width: 768px) {
+    .weather-container {
+        padding: 16px;
+        font-size: 18px;
+    }
+
+    .theme-toggle-btn {
+        top: 18px;
+        left: 70%;
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+    }
+
+    .weather-header,
+    .city-name {
+        font-size: 1.4rem;
+    }
+}
+
+/* Devices up to 1080px */
+@media (max-width: 1080px) {
+    .theme-toggle-btn {
+        left: 92%;
+    }
+
+    .weather-container {
+        padding: 18px;
+        font-size: 19px;
+    }
+}
+
+/* For wider screens, default styles apply */
+@media (min-width: 1081px) {
+    .theme-toggle-btn {
+        top: 20px;
+        left: 94%;
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .weather-container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 22px;
+        font-size: 20px;
+    }
+}
+

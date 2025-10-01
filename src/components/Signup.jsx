@@ -138,6 +138,13 @@ import { authService } from "../services/authService";
 //   );
 // };
 
+
+
+
+
+
+
+// <------------------new code--------------->
 // Animated Signup Component
 const Signup = ({ onSignup, onSwitchToLogin }) => {
   const [formData, setFormData] = useState({
@@ -245,4 +252,8 @@ const Signup = ({ onSignup, onSwitchToLogin }) => {
 
 
 
+
+
 export default Signup;
+
+
